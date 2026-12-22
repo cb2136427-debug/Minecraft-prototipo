@@ -1,0 +1,4 @@
+Compilar: "make" con PS2DEV/PS2SDK/GSKIT configurados, o subi todo a GitHub
+(incluida la carpeta .github) y baja el ELF desde Actions.
+Controles: stick izq mover, stick der camara, X saltar, R1 picar, L1 poner,
+L2/R2 cambiar slot, Triangulo crafteo (cruceta y X), Start pausa y guardar.
